@@ -4,18 +4,13 @@ A complete furniture store: a calm, editorial storefront for customers and a ful
 
 Designed and built by [Zohre Tabatabaei](https://github.com/zohre-tabatabaei).
 
-**[Open the live store →](https://decofam.venzoh.com)**
+**[Read the case study →](https://venzoh.com/work/decofam)**
 
 ![Decofam on desktop and phone](screenshots/01-cover.jpg)
 
-## Try it
+## The live demo
 
-Everything on the live store works, the admin panel included.
-
-- **As a customer:** open the account page and choose **Continue as demo**.
-- **As the store's team:** open [decofam.venzoh.com/admin](https://decofam.venzoh.com/admin) and choose **Continue as demo admin**.
-
-Each visitor works in a private copy of the data, so you can change anything without affecting anyone else; the copy is cleared after an hour of inactivity. Payments run in Stripe's test mode, and email and text messages are switched off, so nothing real is charged or sent.
+The live demo is offline for now. While it ran, anyone could sign in as a demo customer or demo admin, and each visitor worked in a private copy of the data that was cleared after an hour of inactivity. Payments ran in Stripe's test mode, and email and text messages were switched off, so nothing real was charged or sent. The screenshots below were taken on the live store.
 
 ## Storefront
 
@@ -36,7 +31,7 @@ Each visitor works in a private copy of the data, so you can change anything wit
 
 ![Customer account](screenshots/05-customer-account.jpg)
 
-- Sign-in without a password: an email link, Google or a code by text message (switched off on the live store, where the demo button is used instead)
+- Sign-in without a password: an email link, Google or a code by text message ((switched off on the live demo, where a demo button was used instead))
 - Online, installment and in-store orders with their status, wallet and addresses
 - Returns and exchanges within the store's return window, counted from delivery; a refund gives back the tax and discount share actually paid, and on an installment order comes off what is still owed first
 - A guest's orders move into their account the first time they sign in with the same email
