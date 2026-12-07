@@ -31,7 +31,7 @@ The live demo is offline for now. While it ran, anyone could sign in as a demo c
 
 ![Customer account](screenshots/05-customer-account.jpg)
 
-- Sign-in without a password: an email link, Google or a code by text message ((switched off on the live demo, where a demo button was used instead))
+- Sign-in without a password: an email link, Google or a code by text message (switched off on the live demo, where a demo button was used instead)
 - Online, installment and in-store orders with their status, wallet and addresses
 - Returns and exchanges within the store's return window, counted from delivery; a refund gives back the tax and discount share actually paid, and on an installment order comes off what is still owed first
 - A guest's orders move into their account the first time they sign in with the same email
